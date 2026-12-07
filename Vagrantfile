@@ -8,6 +8,7 @@ Vagrant.configure("2") do |config|
 
   config.vm.define "ubuntu" do |ubuntu|
     ubuntu.vm.box = "SecDay/ubuntu"
+    ubuntu.vm.box_url = "https://boxes.secday.com.br/ubuntu/metadata.json"
     ubuntu.vm.hostname = "SIEM101-UBUNTU"
     ubuntu.vm.box_version = "1.0.1"
     ubuntu.vm.network "private_network", ip: IP_BASE + "10"
@@ -29,6 +30,7 @@ Vagrant.configure("2") do |config|
 
   config.vm.define "windows_2022" do |windows_2022|
     windows_2022.vm.box = "SecDay/windows_2022"
+    windows_2022.vm.box_url = "https://boxes.secday.com.br/windows_2022/metadata.json"
     windows_2022.vm.box_version = "1.0.0"
     windows_2022.vm.hostname = "SIEM101-WIN2022"
     windows_2022.vm.network "private_network", ip: IP_BASE + "11"
